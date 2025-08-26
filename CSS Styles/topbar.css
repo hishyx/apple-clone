@@ -13,6 +13,9 @@ body{
   margin-right: 0px;
   background-color: rgb(255, 255, 255);
   margin-top: 42px;
+  overflow-x: hidden;
+
+
  
 
 }
